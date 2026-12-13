@@ -22,7 +22,10 @@ Hint definitions rot: months later nobody knows whether a hint can be deleted. p
 
 ## `psst audit`
 
+`audit` parses your source with `@babel/parser`, an optional peer dependency. Install it as a dev dependency first:
+
 ```bash
+npm i -D @babel/parser
 npx @usesimpler/psst audit --definitions src/hints.ts --src src
 ```
 
