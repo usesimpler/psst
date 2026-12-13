@@ -5,7 +5,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usesimpler/psst.git"
+    "url": "git+https://github.com/usesimpler/psst.git"
+  },
+  "homepage": "https://github.com/usesimpler/psst#readme",
+  "bugs": {
+    "url": "https://github.com/usesimpler/psst/issues"
   },
   "type": "module",
   "sideEffects": false,
@@ -39,13 +43,14 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "psst": "./dist/cli.js"
+    "psst": "dist/cli.js"
   },
   "scripts": {
     "build": "tsup",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "peerDependencies": {
     "react": ">=18"
@@ -57,6 +62,10 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   },
   "devDependencies": {
     "@testing-library/react": "^16.3.3",
