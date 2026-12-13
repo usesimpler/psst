@@ -1,6 +1,6 @@
 {
   "name": "@usesimpler/psst",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A polite tap on the shoulder for new features. Headless new-feature hint engine.",
   "license": "MIT",
   "repository": {
