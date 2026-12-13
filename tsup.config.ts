@@ -23,6 +23,6 @@ export default defineConfig([
     platform: 'node',
     target: 'node18',
     banner: { js: '#!/usr/bin/env node' },
-    external: ['typescript'],
+    external: ['typescript', '@babel/parser'],
   },
 ])

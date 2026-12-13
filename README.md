@@ -132,6 +132,7 @@ clock.advance(86_400_000)
 ## Hint hygiene
 
 ```bash
+npm i -D @babel/parser   # optional peer dependency, needed only by audit
 npx @usesimpler/psst audit --definitions src/hints.ts --src src --fail-on expired:30d,orphaned
 ```
 

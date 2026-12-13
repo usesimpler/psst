@@ -53,9 +53,13 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "peerDependencies": {
+    "@babel/parser": "^8.1.7",
     "react": ">=18"
   },
   "peerDependenciesMeta": {
+    "@babel/parser": {
+      "optional": true
+    },
     "react": {
       "optional": true
     }
@@ -68,6 +72,7 @@
     "provenance": true
   },
   "devDependencies": {
+    "@babel/parser": "^8.1.7",
     "@testing-library/react": "^16.3.3",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
@@ -80,8 +85,5 @@
     "tsup": "^9.0.0",
     "typescript": "~5.9",
     "vitest": "^5.1.2"
-  },
-  "dependencies": {
-    "@babel/parser": "^8.1.7"
   }
 }
